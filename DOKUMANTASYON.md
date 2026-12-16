@@ -19,7 +19,7 @@ Bu proje, Yazılım Sınama dersi ödev gereksinimlerini eksiksiz karşılamak a
 | Çoklu kullanıcı modu (2 fare, ağ/soket) | Tamamlandı | TCP `ServerSocket` + `Socket` ile aynı LAN veya `localhost` üzerinden karşılıklı oyun |
 | Hamle modu (her modda hamle sayısı) | Tamamlandı | Tüm modlarda hamle sayacı, isteğe bağlı sınırlı hamle modu, mavi-kırmızı parçalı gösterge çubuğu |
 | En az 3 adet Test Case | Tamamlandı | 3 ana test grubu (`TC-01`, `TC-02`, `TC-03`) altında toplam 9 JUnit 5 otomatik testi |
-| Dokümantasyon ve Mail | Tamamlandı | `DOKUMANTASYON.md`, `README.md` ve `MAIL_TASLAGI.txt` |
+| Dokümantasyon | Tamamlandı | `DOKUMANTASYON.md` ve `README.md` |
 
 ---
 

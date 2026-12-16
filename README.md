@@ -43,4 +43,3 @@ Java Swing ve TCP Soket programlama ile geliştirilmiş, **3 oyun modlu**, **Ham
 ## Dokümantasyon
 
 - Detaylı teknik dokümantasyon ve test senaryosu tabloları için: [DOKUMANTASYON.md](DOKUMANTASYON.md)
-- Gönderime hazır ödev e-posta taslağı için: [MAIL_TASLAGI.txt](MAIL_TASLAGI.txt)
